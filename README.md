@@ -1,9 +1,9 @@
-#  KeplerFlow: AI-Powered Exoplanet Discovery 
+#  Astral: AI-Powered Exoplanet Discovery 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![NASA Space Apps](https://img.shields.io/badge/NASA%20Space%20Apps-2025-blue)](https://www.spaceappschallenge.org/)
 
-An AI-p**KeplerFlow** is a machine learning system designed to discover and classify exoplanets using data from NASA's Kepler, K2, and TESS missions. By implementing ensemble methodologies, it achieves high precision in distinguishing between confirmed exoplanets and false positives.
+An AI-powered system, **Astral** is a machine learning platform designed to discover and classify exoplanets using data from NASA's Kepler, K2, and TESS missions. By implementing ensemble methodologies, it achieves high precision in distinguishing between confirmed exoplanets and false positives.
  with high accuracy.
 
 ## Features
@@ -43,14 +43,14 @@ An AI-p**KeplerFlow** is a machine learning system designed to discover and clas
 ### Launch the Web Application
 To start the interactive detection interface:
 ```bash
-python scripts/launch_keplerflow.py
+python scripts/launch_astral.py
 ```
 Visit `http://localhost:8050` in your browser to access the application.
 
 ### Train the Enhanced Model
 If you need to retrain the models with fresh data:
 ```bash
-python scripts/keplerflow_pipeline.py
+python scripts/astral_pipeline.py
 ```
 
 ## Dataset Information

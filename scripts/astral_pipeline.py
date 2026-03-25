@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Enhanced NASA Space Apps Challenge 2025 - KeplerFlow Advanced Exoplanet Detection
+Enhanced NASA Space Apps Challenge 2025 - Astral Advanced Exoplanet Detection
 Incorporating methodologies from top-performing research papers to achieve superior results
 """
 

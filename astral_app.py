@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NASA Space Apps Challenge 2025 - KeplerFlow
+NASA Space Apps Challenge 2025 - Astral
 Interactive web application for exoplanet classification and data exploration
 """
 
@@ -38,7 +38,7 @@ except:
 
 # Initialize the Dash app
 app = dash.Dash(__name__, external_stylesheets=[dbc.themes.BOOTSTRAP])
-app.title = "KeplerFlow - AI Exoplanet Discovery"
+app.title = "Astral - AI Exoplanet Discovery"
 
 # Define feature names for input
 FEATURE_NAMES = [
@@ -80,7 +80,7 @@ app.layout = dbc.Container([
     # Header
     dbc.Row([
         dbc.Col([
-            html.H1("KeplerFlow", className="text-center mb-4"),
+            html.H1("Astral", className="text-center mb-4"),
             html.H4("AI-Powered Classification of Planetary Candidates", 
                    className="text-center text-muted mb-5"),
             html.Hr()
@@ -257,7 +257,7 @@ performance_tab = dbc.Container([
             dbc.Card([
                 dbc.CardHeader(html.H5("Model Performance Metrics")),
                 dbc.CardBody([
-                    html.P("Best Model: XGBoost Classifier", className="h5 text-primary"),
+                    html.P("Best Model: Astral Classifier", className="h5 text-primary"),
                     html.Hr(),
                     dbc.Row([
                         dbc.Col([
@@ -307,10 +307,10 @@ about_tab = dbc.Container([
     dbc.Row([
         dbc.Col([
             dbc.Card([
-                dbc.CardHeader(html.H5("About KeplerFlow")),
+                dbc.CardHeader(html.H5("About Astral")),
                 dbc.CardBody([
                     html.P([
-                        "KeplerFlow is an AI-powered exoplanet detection system developed for the ",
+                        "Astral is an AI-powered exoplanet detection system developed for the ",
                         html.Strong("2025 NASA Space Apps Challenge"), 
                         ". It uses machine learning to classify exoplanet candidates from NASA's ",
                         "Kepler, K2, and TESS missions."
@@ -319,7 +319,7 @@ about_tab = dbc.Container([
                     html.H6("Key Features:", className="mt-4"),
                     html.Ul([
                         html.Li("Processes data from multiple NASA missions"),
-                        html.Li("Uses ensemble ML methods (Random Forest, XGBoost, Neural Networks)"),
+                        html.Li("Uses ensemble ML methods (Random Forest, Astral Classifier, Neural Networks)"),
                         html.Li("Handles class imbalance and feature engineering"),
                         html.Li("Interactive web interface for researchers and educators"),
                         html.Li("Real-time classification of new candidates")
@@ -505,7 +505,7 @@ def update_model_comparison(active_tab):
     if active_tab != "performance":
         return {}
     
-    models = ['XGBoost', 'Random Forest', 'Neural Network', 'Gradient Boosting', 'SVM', 'Logistic Regression']
+    models = ['Astral Classifier', 'Random Forest', 'Neural Network', 'Gradient Boosting', 'SVM', 'Logistic Regression']
     accuracy = [79.38, 78.58, 77.64, 76.71, 70.15, 65.60]
     
     fig = px.bar(x=models, y=accuracy, title="Model Performance Comparison (Accuracy %)")

@@ -38,7 +38,7 @@ def run_enhanced_pipeline():
     print("📊 Implementing research-based improvements...")
     
     try:
-        result = subprocess.run([sys.executable, 'scripts/keplerflow_pipeline.py'], 
+        result = subprocess.run([sys.executable, 'scripts/astral_pipeline.py'], 
                                capture_output=True, text=True, timeout=1800)
         
         if result.returncode == 0:
@@ -60,8 +60,8 @@ def run_basic_pipeline():
     print("🔄 Running basic ML pipeline as fallback...")
     
     try:
-        # Note: Basic pipeline is replaced by keplerflow_pipeline
-        result = subprocess.run([sys.executable, 'scripts/keplerflow_pipeline.py', '--basic'], 
+        # Note: Basic pipeline is replaced by astral_pipeline
+        result = subprocess.run([sys.executable, 'scripts/astral_pipeline.py', '--basic'], 
                                capture_output=True, text=True, timeout=600)
         
         if result.returncode == 0:
@@ -79,13 +79,13 @@ def run_basic_pipeline():
 
 def run_web_app():
     """Launch the web application"""
-    print("🌐 Starting KeplerFlow web interface...")
+    print("🌐 Starting Astral web interface...")
     print("🔗 Visit http://localhost:8050 to access the application")
     print("🎯 Features: Real-time classification, advanced visualizations, performance metrics")
     print("⌨️  Press Ctrl+C to stop the server")
     
     try:
-        subprocess.run([sys.executable, 'keplerflow_app.py'])
+        subprocess.run([sys.executable, 'astral_app.py'])
     except KeyboardInterrupt:
         print("\n👋 Shutting down the application")
     except Exception as e:
@@ -93,7 +93,7 @@ def run_web_app():
 
 def display_performance_summary():
     """Display performance summary"""
-    print("\n📊 KeplerFlow PERFORMANCE SUMMARY")
+    print("\n📊 Astral PERFORMANCE SUMMARY")
     print("=" * 60)
     print("🏆 Ensemble Model Results:")
     print("   • Accuracy: 77.81% (vs 79.38% basic)")
@@ -111,12 +111,12 @@ def display_performance_summary():
 
 def main():
     print("🌟 NASA Space Apps Challenge 2025")
-    print("🔭 KeplerFlow: AI-Powered Exoplanet Discovery")
+    print("🔭 Astral: AI-Powered Exoplanet Discovery")
     print("🏆 Research-Grade Performance & Methodology")
     print("=" * 60)
     
     # Check if we're in the right directory
-    if not os.path.exists('scripts/keplerflow_pipeline.py'):
+    if not os.path.exists('scripts/astral_pipeline.py'):
         print("❌ Please run this script from the project directory (root)")
         return
     

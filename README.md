@@ -5,6 +5,7 @@
 
 An AI-powered system, **Astral** is a machine learning platform designed to discover and classify exoplanets using data from NASA's Kepler, K2, and TESS missions. By implementing ensemble methodologies, it achieves high precision in distinguishing between confirmed exoplanets and false positives.
  with high accuracy.
+ 
 
 ## Features
 
